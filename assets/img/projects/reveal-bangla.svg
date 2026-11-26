@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, 'Noto Sans Bengali', sans-serif">
+  <rect width="640" height="360" fill="#f8f7fc"/>
+  <defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a93a0"/></marker></defs>
+  <text x="32" y="44" font-size="15" font-weight="700" fill="#4b3f8f" letter-spacing="1">MULTI-STEP REASONING · EN ↔ BN</text>
+
+  <!-- English lane -->
+  <text x="32" y="96" font-size="13" font-weight="700" fill="#2b4c6f">EN</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="70" y="72" width="96" height="40" rx="6" fill="#eef3f9" stroke="#2b4c6f"/><text x="118" y="97" fill="#2b4c6f">Question</text>
+    <rect x="196" y="72" width="80" height="40" rx="6" fill="#fff" stroke="#9aa5ae"/><text x="236" y="97">Step 1</text>
+    <rect x="300" y="72" width="80" height="40" rx="6" fill="#fff" stroke="#9aa5ae"/><text x="340" y="97">Step 2</text>
+    <rect x="404" y="72" width="80" height="40" rx="6" fill="#fff" stroke="#9aa5ae"/><text x="444" y="97">Step 3</text>
+    <rect x="514" y="72" width="94" height="40" rx="6" fill="#2b4c6f"/><text x="561" y="97" fill="#fff">Answer</text>
+  </g>
+  <g stroke="#8a93a0" stroke-width="1.6"><path d="M168 92h24" marker-end="url(#r)"/><path d="M278 92h18" marker-end="url(#r)"/><path d="M382 92h18" marker-end="url(#r)"/><path d="M486 92h24" marker-end="url(#r)"/></g>
+
+  <!-- translation arrows -->
+  <g stroke="#c9c3e6" stroke-width="1.6" stroke-dasharray="4 3"><path d="M118 116v62"/><path d="M236 116v62"/><path d="M340 116v62"/><path d="M444 116v62"/><path d="M561 116v62"/></g>
+  <text x="620" y="150" font-size="12" fill="#6b7682" text-anchor="end">human translation</text>
+
+  <!-- Bangla lane -->
+  <text x="32" y="210" font-size="13" font-weight="700" fill="#4b3f8f">BN</text>
+  <g font-size="14" text-anchor="middle">
+    <rect x="70" y="184" width="96" height="40" rx="6" fill="#efedf9" stroke="#4b3f8f"/><text x="118" y="209" fill="#4b3f8f">প্রশ্ন</text>
+    <rect x="196" y="184" width="80" height="40" rx="6" fill="#fff" stroke="#9aa5ae"/><text x="236" y="209">ধাপ ১</text>
+    <rect x="300" y="184" width="80" height="40" rx="6" fill="#fff" stroke="#9aa5ae"/><text x="340" y="209">ধাপ ২</text>
+    <rect x="404" y="184" width="80" height="40" rx="6" fill="#fff" stroke="#9aa5ae"/><text x="444" y="209">ধাপ ৩</text>
+    <rect x="514" y="184" width="94" height="40" rx="6" fill="#4b3f8f"/><text x="561" y="209" fill="#fff">উত্তর</text>
+  </g>
+  <g stroke="#8a93a0" stroke-width="1.6"><path d="M168 204h24" marker-end="url(#r)"/><path d="M278 204h18" marker-end="url(#r)"/><path d="M382 204h18" marker-end="url(#r)"/><path d="M486 204h24" marker-end="url(#r)"/></g>
+
+  <!-- attribution bar -->
+  <text x="32" y="276" font-size="12" fill="#6b7682">step attribution</text>
+  <g>
+    <rect x="196" y="262" width="80" height="18" rx="3" fill="#d9d4f0"/>
+    <rect x="300" y="262" width="80" height="18" rx="3" fill="#a99fdc"/>
+    <rect x="404" y="262" width="80" height="18" rx="3" fill="#6b5fc0"/>
+  </g>
+  <text x="32" y="322" font-size="12" fill="#6b7682">EngLlama vs. BenLlama (1B) · binary &amp; non-binary questions</text>
+</svg>

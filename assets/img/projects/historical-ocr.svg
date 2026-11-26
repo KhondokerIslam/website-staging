@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#faf7f0"/>
+  <defs><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8c6d3f"/></marker></defs>
+
+  <!-- fragment -->
+  <path d="M40 70 L170 58 L196 96 L188 170 L206 230 L150 286 L70 280 L46 220 L58 150 Z" fill="#e8d9b5" stroke="#b59a64" stroke-width="1.5"/>
+  <g font-family="'Times New Roman', serif" font-size="22" fill="#5a4522" text-anchor="middle">
+    <text x="120" y="112">שלום</text><text x="118" y="152">אבגד</text><text x="124" y="192">הוזח</text><text x="120" y="232">טיכל</text>
+  </g>
+  <g fill="none" stroke="#2b4c6f" stroke-width="1.5" stroke-dasharray="4 3">
+    <rect x="76" y="90" width="90" height="30"/><rect x="74" y="130" width="90" height="30"/><rect x="80" y="170" width="90" height="30"/><rect x="76" y="210" width="90" height="30"/>
+  </g>
+  <text x="120" y="314" font-size="12" text-anchor="middle" fill="#6b7682">Hebrew fragments</text>
+
+  <!-- archival page -->
+  <g transform="translate(244,58)">
+    <rect width="150" height="228" fill="#fffdf7" stroke="#b59a64"/>
+    <rect x="14" y="14" width="122" height="40" fill="#f3e1d9" stroke="#b8483c"/>
+    <rect x="14" y="64" width="122" height="150" fill="#e3ecf4" stroke="#2b4c6f"/>
+    <g stroke="#8a7a5c" stroke-width="2">
+      <path d="M22 30 q20 -6 40 0 t40 0 t26 0"/><path d="M22 42 q20 -6 40 0 t40 0"/>
+      <path d="M22 82 q20 -6 40 0 t40 0 t26 0"/><path d="M22 100 q20 -6 40 0 t40 0 t26 0"/><path d="M22 118 q20 -6 40 0 t40 0 t26 0"/>
+      <path d="M22 136 q20 -6 40 0 t40 0"/><path d="M22 154 q20 -6 40 0 t40 0 t26 0"/><path d="M22 172 q20 -6 40 0 t40 0 t26 0"/><path d="M22 190 q20 -6 40 0 t26 0"/>
+    </g>
+  </g>
+  <text x="319" y="314" font-size="12" text-anchor="middle" fill="#6b7682">16th–18th c. resolutions</text>
+
+  <path d="M410 172 h44" stroke="#8c6d3f" stroke-width="2" marker-end="url(#o)"/>
+
+  <!-- output -->
+  <g transform="translate(466,110)">
+    <rect width="146" height="124" rx="8" fill="#fff" stroke="#d8cdb6"/>
+    <text x="14" y="30" font-size="12" fill="#6b7682">segmentation</text>
+    <text x="14" y="50" font-size="12" fill="#6b7682">→ CRNN + CTC</text>
+    <text x="14" y="84" font-family="Menlo, monospace" font-size="15" fill="#1d2733">"Resolved,</text>
+    <text x="14" y="104" font-family="Menlo, monospace" font-size="15" fill="#1d2733"> that the…"</text>
+  </g>
+  <text x="539" y="314" font-size="12" text-anchor="middle" fill="#6b7682">transcription</text>
+</svg>

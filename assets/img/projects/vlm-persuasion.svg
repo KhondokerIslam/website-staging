@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="640" height="360" fill="#fbf8f6"/>
+  <!-- triangle -->
+  <polygon points="320,46 120,316 520,316" fill="none" stroke="#c9b8ae" stroke-width="2"/>
+  <g font-weight="700" font-size="17" text-anchor="middle">
+    <circle cx="320" cy="46" r="30" fill="#2b4c6f"/><text x="320" y="52" fill="#fff">Logos</text>
+    <circle cx="120" cy="316" r="30" fill="#b8483c"/><text x="120" y="322" fill="#fff">Ethos</text>
+    <circle cx="520" cy="316" r="30" fill="#c0892b"/><text x="520" y="322" fill="#fff">Pathos</text>
+  </g>
+  <g font-size="12" fill="#6b7682" text-anchor="middle">
+    <text x="320" y="96">reasoning</text>
+    <text x="120" y="270">credibility</text>
+    <text x="520" y="270">emotion</text>
+  </g>
+  <!-- image + tweet in centre -->
+  <g transform="translate(250,150)">
+    <rect width="140" height="110" rx="8" fill="#fff" stroke="#d9cfc8"/>
+    <rect x="10" y="10" width="120" height="58" rx="4" fill="#eef3f9"/>
+    <polyline points="14,62 44,36 66,52 92,24 126,62" fill="none" stroke="#2b4c6f" stroke-width="2"/>
+    <circle cx="108" cy="24" r="6" fill="#c0892b"/>
+    <rect x="10" y="78" width="110" height="7" rx="3" fill="#d6dbe0"/>
+    <rect x="10" y="92" width="80" height="7" rx="3" fill="#d6dbe0"/>
+  </g>
+  <text x="320" y="282" font-size="12" text-anchor="middle" fill="#1d2733">image + tweet → VLM</text>
+</svg>
